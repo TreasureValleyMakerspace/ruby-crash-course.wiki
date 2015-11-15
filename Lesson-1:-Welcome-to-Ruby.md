@@ -1,6 +1,6 @@
 Welcome to Ruby! Ruby is an Object-Oriented Programming language, also known as an OOP language. That means that everything is considered an object. To get started, please clone our repository with Git using this command.
 
-`git clone git@github.com:TreasureValleyMakerspace/ruby-crash-course`
+`git clone https://github.com/TreasureValleyMakerspace/ruby-crash-course.git`
 
 Let's start with the basics. Please open `Lesson 1a.rb` in your editor. We like [Atom](http://atom.io). You will see the following code:
 ````ruby
