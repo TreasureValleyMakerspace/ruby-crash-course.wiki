@@ -38,6 +38,7 @@ There are three parts of the syntax.
 * Variable name -- This is noted as `name` in the example syntax.
 * Assignment operator -- This is simply an equal sign or a `=`.
 * Value -- This is what belongs to the variable. It can be many types of data.
+
 > **Challenge**
 
 > On line 4, create a variable called `my_float` and set it equal to anything you wish. Make sure you use quotes if it is a string (words).
