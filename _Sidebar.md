@@ -1,3 +1,5 @@
+[Tips](Tips)
+
 ### Lessons
 Lesson 1: Introduction to Ruby
 
