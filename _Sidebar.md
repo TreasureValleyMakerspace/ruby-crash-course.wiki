@@ -1,10 +1,11 @@
 ### Lessons
 Lesson 1: Introduction to Ruby
-    1. `puts` and `print`
-    2. Variables and Data Types
-    3. String Methods
-    4. Comments
-    5. Review
+1. `puts` and `print`
+2. Variables and Data Types
+3. String Methods
+4. Comments
+5. Review
+
 ### Projects
 Lesson 1: Hello There!
 
