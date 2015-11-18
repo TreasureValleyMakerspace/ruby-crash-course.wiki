@@ -13,5 +13,5 @@ Lesson 2: Coming Soon...
 Lesson 1: Hello There!
 
 ### Resources
-[Ruby Official Site](http://ruby-lang.org)
+[Ruby Official Site](http://ruby-lang.org) |
 [Codecademy \(Where the outline comes from!\)](http://codecademy.com)
