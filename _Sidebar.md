@@ -7,8 +7,11 @@ Lesson 1: Introduction to Ruby
 4. Comments
 5. Review
 
+Lesson 2: Coming Soon...
+
 ### Projects
 Lesson 1: Hello There!
 
 ### Resources
 [Ruby Official Site](http://ruby-lang.org)
+[Codecademy \(Where the outline comes from!\)](http://codecademy.com)
