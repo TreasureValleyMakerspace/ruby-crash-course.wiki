@@ -42,3 +42,7 @@ There are three parts of the syntax.
 > **Challenge**
 
 > On line 4, create a variable called `my_float` and set it equal to anything you wish. Make sure you use quotes if it is a string (words).
+
+# Lesson 1c: Math
+
+Ruby is capable of doing math.
