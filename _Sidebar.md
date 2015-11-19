@@ -1,7 +1,7 @@
 [Tips](Tips)
 
 ### Lessons
-[Lesson 1: Introduction to Ruby](../Lesson-1-Home)
+[Lesson 1: Introduction to Ruby](../wiki/Lesson-1-Home)
 
 1. [`puts` and `print`](../Puts-and-Print)
 2. Variables and Data Types
