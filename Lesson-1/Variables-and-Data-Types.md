@@ -18,7 +18,8 @@ You should also know the three basic __data types__. They are strings, integers 
 I want you to try to make three variables. One for your name (named `my_name`), your age (named `my_age`), and whether you like computer programing (named `my_bool`).
 
 > ### ![Code Sample](http://goo.gl/eWS9fD)  Answer
-It should be similar to so
+Found in var-and-data-types.rb
+It should be similar to so.
 ```ruby
 my_name = "RubyBot"
 my_age = 8
